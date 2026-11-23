@@ -116,7 +116,7 @@ const loadingStyle = {
 
 function buildPanel(React, layout, host) {
   const { createElement: h, useState, useEffect, useRef } = React
-  const service = host?.desktopWorkbenches?.service
+  const service = host?.desktopWorkbenches?.service || host?.desktopWorkbenches
 
   function currentSession() {
     if (typeof service?.currentSession === 'function') return service.currentSession() || null
@@ -196,6 +196,7 @@ function buildPanel(React, layout, host) {
     const shellRef = useRef(null)
     const dragHostRef = useRef(null)
     const frameRef = useRef(null)
+    const creatingRef = useRef(false)
 
     const [sessionTick, setSessionTick] = useState(0)
     const activeSession = (() => { try { const id = service?.currentSession?.(); return id && service?.ownsSession?.(id) ? id : null } catch { return null } })()
@@ -298,6 +299,8 @@ function buildPanel(React, layout, host) {
         }
         return
       }
+      if (creatingRef.current) return
+      creatingRef.current = true
       setConnecting(true)
       try {
         let workspaceId
@@ -313,8 +316,9 @@ function buildPanel(React, layout, host) {
           ? '会话已就绪：草稿已填入右侧输入框，按回车发送'
           : '会话已就绪；输入框就绪后草稿会自动填入')
       } catch (error) {
-        setNote(`没能调起会话：${error?.message ?? error}`)
+        setNote(`没能调起会话：${error?.message ?? error}。可以再次点击重试。`)
       } finally {
+        creatingRef.current = false
         setConnecting(false)
       }
     }
@@ -361,7 +365,10 @@ function buildPanel(React, layout, host) {
       const controller = new AbortController()
       fetch(DATA_ROOT_URL, { signal: controller.signal, credentials: 'same-origin' })
         .then((r) => (r.ok ? r.json() : null))
-        .then((info) => { if (info?.dir) setDataDir(info.dir) })
+        .then((info) => {
+          const resolvedDir = info?.dir || info?.dataRoot || info?.root
+          if (resolvedDir) setDataDir(resolvedDir)
+        })
         .catch(() => {})
       return () => controller.abort()
     }, [])
@@ -375,7 +382,10 @@ function buildPanel(React, layout, host) {
       }
       try {
         const dir = await uiWs.pickDirectory()
-        if (!dir) return
+        if (!dir) {
+          setDirNote('已取消选择目录；当前资料目录没有更改。')
+          return
+        }
         if (isForbiddenDir(dir)) {
           setDirNote('目录被拒绝：主目录、桌面、下载根或 tmp 目录禁止作为资料目录')
           return
@@ -386,23 +396,38 @@ function buildPanel(React, layout, host) {
           body: JSON.stringify({ dir }),
           credentials: 'same-origin',
         })
-        const data = await resp.json()
+        const data = await resp.json().catch(() => ({}))
         if (!resp.ok) {
-          setDirNote(`保存失败：${data.error || resp.statusText}`)
+          setDirNote(`保存失败：${data.reason || data.error || resp.statusText}`)
           return
         }
-        setDataDir(data.dir)
-        setDirNote('资料目录已切换')
-        try { frameRef.current?.contentWindow?.postMessage({ type: 'bcc:data-dir-changed', dir: data.dir }, '*') } catch {}
+        const appliedDir = data.dir || data.dataRoot || data.root || dir
+        setDataDir(appliedDir)
+        setDirNote('资料目录已切换到：' + appliedDir)
+        try { frameRef.current?.contentWindow?.postMessage({ type: 'bcc:data-dir-changed', dir: appliedDir }, '*') } catch {}
       } catch (error) {
         setDirNote(`选择失败：${error?.message ?? error}`)
       }
     }
 
+    const agentLabel = !canOpenSession
+      ? 'AI 对话暂不可用'
+      : connecting ? '正在连接…'
+        : !hasConversation ? 'AI 对话'
+          : paneOpen ? '收起 AI 对话' : '展开 AI 对话'
+    const shownNote = note || dirNote || (canOpenSession ? '' : NO_SESSION_CAPABILITY_NOTE)
+
+    if (phase === 'broken') {
+      return h('main', {
+        style: { flex: 1, display: 'flex', flexDirection: 'column', gap: 12, justifyContent: 'center', alignItems: 'center', padding: 28, textAlign: 'center', color: '#34413c' },
+      },
+        h('strong', { style: { fontSize: 17 } }, `小基宝工作台没能打开${version ? `（v${version}）` : ''}`),
+        h('p', { role: 'status', style: { margin: 0, maxWidth: 520, color: '#596c62' } }, detail || '页面没有加载成功。'),
+        h('button', { type: 'button', onClick: () => { setAttempt((n) => n + 1) }, style: buttonStyle }, '重新加载'))
+    }
+
     const percent = Math.round(width * 100)
-    const paneVisible = paneOpen || hasConversation
-    const agentLabel = connecting ? '正在连接…' : hasConversation ? (paneOpen ? '收起 AI 对话' : '展开 AI 对话') : 'AI 对话'
-    const shownNote = dirNote || note
+    const paneVisible = paneOpen && (hasConversation || connecting)
 
     return h('main', { style: rootStyle },
       h('header', { style: headerStyle },

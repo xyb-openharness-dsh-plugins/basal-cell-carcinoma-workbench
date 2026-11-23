@@ -1,4 +1,4 @@
-/* 基底细胞皮肤癌（小基宝 BasePal）合成演示档案数据 */
+/* 基底细胞皮肤癌（小基宝 BasePal）合成演示档案数据 · 含 ClinicalTrials 523 条真实快照代表性样本 */
 window.DEMO_DATA = {
   "TODAY": "2026-11-23",
   "metricDefs": [
@@ -520,7 +520,8 @@ window.DEMO_DATA = {
           "hospital": "复旦大学附属华山医院",
           "docId": "doc-a-2",
           "is_private": 0,
-          "private": false
+          "private": false,
+          "fullText": "【复旦大学附属华山医院 · Mohs 显微描记手术及即刻皮瓣修复记录】\n手术日期：2026-09-18\n受检/手术患者：陈康平（男，64 岁）\n部位：鼻背部高危 H 区\n冰冻切片切缘记录：第 1 轮第 12–6 点方向外侧切缘见残余肿瘤细胞巢；第 2 轮扩切 2.0 mm 后，外侧切缘（最近 2.5 mm）及深面切缘（最近 1.8 mm）各象限均未见肿瘤细胞残留，达到 R0 组织学阴性。\n修复方式：鼻背滑行皮瓣无张力对合缝合。\n提示：记录来自合成示例，仅供工作台整理演示，实际临床处理以主诊医生医嘱为准。"
         },
         {
           "id": "rep-a-1",
@@ -533,7 +534,8 @@ window.DEMO_DATA = {
           "hospital": "复旦大学附属华山医院",
           "docId": "doc-a-1",
           "is_private": 0,
-          "private": false
+          "private": false,
+          "fullText": "【复旦大学附属华山医院 · 皮肤活检组织病理诊断报告】\n检查日期：2026-08-25\n临床部位：鼻背部 14 mm × 11 mm 珍珠样隆起伴中央浅表溃疡\n镜下所见：表皮下方真皮层内见大小不等基底细胞样肿瘤细胞团巢，周边呈栅栏状排列，肿瘤巢与周围间质之间可见特征性收缩间隙；未见明确神经周围浸润。\n病理类型记述：结节型基底细胞癌（低危亚型），位于高危 H 区，记录皮损最大径 14.0 mm。\n提示：合成示例报告原文。"
         }
       ],
       "documents": [
@@ -1872,7 +1874,8 @@ window.DEMO_DATA = {
           "hospital": "中国医学科学院皮肤病医院",
           "docId": "doc-b-2",
           "is_private": 0,
-          "private": false
+          "private": false,
+          "fullText": "【中国医学科学院皮肤病医院（皮研所）· 门诊生化检验报告单】\n检验日期：2026-01-20（维莫德吉靶向治疗第 8 个月）\n肌酸激酶 (CPK)：280 U/L（参考区间 24–170 U/L）↑\n丙氨酸氨基转移酶 (ALT)：52 U/L（参考区间 7–40 U/L）↑\n血肌酐 (Cr)：68 umol/L（参考区间 45–84 umol/L）正常\n空腹血糖：5.4 mmol/L\n备注：伴中度夜间小腿肌痉挛与味觉减退，已记录随诊由主治医生评估剂量与对症支持。"
         },
         {
           "id": "rep-b-1",
@@ -1885,7 +1888,8 @@ window.DEMO_DATA = {
           "hospital": "中国医学科学院皮肤病医院",
           "docId": "doc-b-1",
           "is_private": 0,
-          "private": false
+          "private": false,
+          "fullText": "【中国医学科学院皮肤病医院（皮研所）· 穿刺活检组织病理报告】\n报告日期：2025-04-20\n患者：张爱珍（女，71 岁） · 左侧面颊部眶下 M 区\n病理所见：肿瘤细胞呈细条索状、分支状浸润真皮全层并深达骨膜浅面纤维软组织，周边栅栏状结构局部缺失，伴间质促纤维增生及局灶神经周围浸润阳性（PNI+）。\n亚型记述：浸润型基底细胞癌（高侵袭亚型），基线最大径 32.0 mm。\n提示：合成示例报告原文。"
         }
       ],
       "documents": [
@@ -1955,6 +1959,1260 @@ window.DEMO_DATA = {
           "savedStatus": false
         }
       ]
+    }
+  ],
+  "TRIAL_SNAPSHOT_META": {
+    "disease": "基底细胞癌 (Basal Cell Carcinoma)",
+    "snapshotDate": "2026-11-23",
+    "source": "ClinicalTrials.gov API v2",
+    "totalCount": 523,
+    "recruitingCount": 83,
+    "chinaSiteCount": 7
+  },
+  "TRIAL_SAMPLES": [
+    {
+      "nctId": "NCT07241585",
+      "briefTitle": "Vitamin D Effects on Immune Microenvironment of Nonmelanoma Skin Cancer After Photodynamic Therapy (PDT)",
+      "title": "Vitamin D Effects on Immune Microenvironment of Nonmelanoma Skin Cancer After Photodynamic Therapy (PDT)",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Case Comprehensive Cancer Center",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Nonmelanoma Skin Cancer",
+        "Basal Cell Carcinoma",
+        "Squamous Cell Carcinoma"
+      ],
+      "interventions": [
+        "Vitamin D (VitD)",
+        "Placebo",
+        "Photodynamic therapy (PDT)",
+        "Mohs surgery or electrodessication & curettage (ED&C) (standard of care)"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07241585"
+    },
+    {
+      "nctId": "NCT07381972",
+      "briefTitle": "Photodynamic Therapy Associated With Sonodynamic Therapy for the Treatment of Nodular Basal Cell Carcinoma",
+      "title": "Photodynamic Therapy Associated With Sonodynamic Therapy for the Treatment of Nodular Basal Cell Carcinoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "University of Sao Paulo",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": [
+        "Nodular Basal Cell Carcinoma of Skin"
+      ],
+      "interventions": [
+        "Control Arm (Conventional Therapy)",
+        "Experimental arm"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07381972"
+    },
+    {
+      "nctId": "NCT07682831",
+      "briefTitle": "Machine Learning Analysis of Two-photon Fluorescence Microscopy of Dermatologic Biopsies",
+      "title": "Machine Learning Analysis of Two-photon Fluorescence Microscopy of Dermatologic Biopsies",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "University of Rochester",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma of Skin",
+        "Squamous Cell Carcinoma (Skin)"
+      ],
+      "interventions": [
+        "Two photon microscopy imaging"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07682831"
+    },
+    {
+      "nctId": "NCT03889899",
+      "briefTitle": "Alpha Radiation Emitters Device (DaRT) for the Treatment of Cutaneous, Mucosal or Superficial Soft Tissue Neoplasia.",
+      "title": "Alpha Radiation Emitters Device (DaRT) for the Treatment of Cutaneous, Mucosal or Superficial Soft Tissue Neoplasia.",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Alpha Tau Medical LTD.",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Skin Cancer",
+        "Mucosal Neoplasm of Oral Cavity",
+        "Soft Tissue Neoplasm"
+      ],
+      "interventions": [
+        "Radiation: Diffusing Alpha Radiation Emitters Therapy (DaRT)"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT03889899"
+    },
+    {
+      "nctId": "NCT06398418",
+      "briefTitle": "R-5780-01 In Combination With PD-1 Checkpoint Inhibitors (Checkpoint Protein on Immune Cells Called T Cells) in Patients With Solid Tumors",
+      "title": "R-5780-01 In Combination With PD-1 Checkpoint Inhibitors (Checkpoint Protein on Immune Cells Called T Cells) in Patients With Solid Tumors",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Rise Therapeutics LLC",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE1",
+      "conditions": [
+        "Solid Tumor, Adult",
+        "Solid Tumor",
+        "Melanoma",
+        "Basal Cell Cancer",
+        "Squamous Cell Cancer",
+        "Adenoma"
+      ],
+      "interventions": [
+        "R-5780"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT06398418"
+    },
+    {
+      "nctId": "NCT07803406",
+      "briefTitle": "Multimodal Imaging of Basal Cell Carcinoma: A Usability Study",
+      "title": "Multimodal Imaging of Basal Cell Carcinoma: A Usability Study",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Bispebjerg Hospital",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma of Skin"
+      ],
+      "interventions": [
+        "Non-invasive multimodal skin imaging"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07803406"
+    },
+    {
+      "nctId": "NCT07182240",
+      "briefTitle": "Pilot Study of Line-Field Confocal Optical Coherence Tomography for Detection of Mohs Micrographic Surgery Margins of Basal Cell Carcinomas",
+      "title": "Pilot Study of Line-Field Confocal Optical Coherence Tomography for Detection of Mohs Micrographic Surgery Margins of Basal Cell Carcinomas",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Roswell Park Cancer Institute",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "LC-OCT Imaging"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07182240"
+    },
+    {
+      "nctId": "NCT07720726",
+      "briefTitle": "Impact of Dysport on PMFF Donor Scar",
+      "title": "Impact of Dysport on PMFF Donor Scar",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Vanderbilt University Medical Center",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE4",
+      "conditions": [
+        "Skin Cancer Excision Site",
+        "Basal Cell Carcinoma",
+        "Squamous Cell Carcinoma",
+        "Melanoma"
+      ],
+      "interventions": [
+        "Abobotulinumtoxin-A",
+        "Control- Saline injection"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07720726"
+    },
+    {
+      "nctId": "NCT06330324",
+      "briefTitle": "Reproductive Options in Inherited Skin Diseases",
+      "title": "Reproductive Options in Inherited Skin Diseases",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Maastricht University Medical Center",
+      "overallStatus": "ENROLLING_BY_INVITATION",
+      "status": "ENROLLING_BY_INVITATION",
+      "phase": "NA",
+      "conditions": [
+        "Ichthyosis",
+        "Palmoplantar Keratoses",
+        "Epidermolysis Bullosa",
+        "Ectodermal Dysplasia",
+        "Basal Cell Nevus Syndrome",
+        "Birt-Hogg-Dube Syndrome"
+      ],
+      "interventions": [],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT06330324"
+    },
+    {
+      "nctId": "NCT07808515",
+      "briefTitle": "A Study Comparing Cemiplimab-based Treatments for Adult Participants With Locally Advanced Basal Cell Skin Cancer (laBCC)",
+      "title": "A Study Comparing Cemiplimab-based Treatments for Adult Participants With Locally Advanced Basal Cell Skin Cancer (laBCC)",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Regeneron Pharmaceuticals",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Locally Advanced Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "Cemiplimab",
+        "Vidutolimod",
+        "Fianlimab"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07808515"
+    },
+    {
+      "nctId": "NCT03210935",
+      "briefTitle": "French National Database of Rare Dermatological Cancers",
+      "title": "French National Database of Rare Dermatological Cancers",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "University Hospital, Lille",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Adnexal Tumor of Skin",
+        "Merkel Cell Carcinoma",
+        "Advanced Basal Cell Carcinoma Requiring Systemic Treatment"
+      ],
+      "interventions": [],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT03210935"
+    },
+    {
+      "nctId": "NCT07358637",
+      "briefTitle": "AI-enhanced OCT Imaging for Pre-surgical Margin Detection of Basal Cell Carcinoma",
+      "title": "AI-enhanced OCT Imaging for Pre-surgical Margin Detection of Basal Cell Carcinoma",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Henry Ford Health System",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma of Skin"
+      ],
+      "interventions": [
+        "AI-OCT"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07358637"
+    },
+    {
+      "nctId": "NCT06981325",
+      "briefTitle": "Evaluation of Efficacy and Safety of Cemiplimab as First Line Treatment for Advanced Basal Cell Carcinoma (BCC) Patients",
+      "title": "Evaluation of Efficacy and Safety of Cemiplimab as First Line Treatment for Advanced Basal Cell Carcinoma (BCC) Patients",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Institut für Klinische Krebsforschung IKF GmbH at Krankenhaus Nordwest",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Basal Cell Carcinoma (BCC)",
+        "First Line Treatment"
+      ],
+      "interventions": [
+        "Cemiplimab"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT06981325"
+    },
+    {
+      "nctId": "NCT06384053",
+      "briefTitle": "Skin Cancer and Hyperthermia and Radiotherapy",
+      "title": "Skin Cancer and Hyperthermia and Radiotherapy",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Kantonsspital Winterthur KSW",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma",
+        "Squamous Cell Carcinoma Skin",
+        "Non-melanoma Skin Cancer"
+      ],
+      "interventions": [
+        "Water-filtered infrared-A-hyperthermia (wIRA) hyperthermia combined",
+        "Radiotherapy (RT)"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT06384053"
+    },
+    {
+      "nctId": "NCT07677124",
+      "briefTitle": "AI-Based Risk Classification and Histopathological Subtype Prediction of Basal Cell Carcinoma Using Dermoscopic Images",
+      "title": "AI-Based Risk Classification and Histopathological Subtype Prediction of Basal Cell Carcinoma Using Dermoscopic Images",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Istanbul Training and Research Hospital",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma"
+      ],
+      "interventions": [],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07677124"
+    },
+    {
+      "nctId": "NCT07773688",
+      "briefTitle": "Two-photon Fluorescence Microscopy of Dermatologic Biopsies",
+      "title": "Two-photon Fluorescence Microscopy of Dermatologic Biopsies",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "University of Rochester",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma of Skin",
+        "Squamous Cell Carcinoma",
+        "Melanocytic Lesion, Adult"
+      ],
+      "interventions": [
+        "Two photon microscopy imaging"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07773688"
+    },
+    {
+      "nctId": "NCT07251413",
+      "briefTitle": "Cemiplimab Plus Imiquimod and Laser Therapy As Neoadjuvant Treatment In Cutaneous Basal Cell Carcinoma",
+      "title": "Cemiplimab Plus Imiquimod and Laser Therapy As Neoadjuvant Treatment In Cutaneous Basal Cell Carcinoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Instituto Oncológico Dr Rosell",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Cutaneous Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "cemiplimab",
+        "Topical imiquimod"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07251413"
+    },
+    {
+      "nctId": "NCT07010692",
+      "briefTitle": "Treating Basal and Squamous Cell Carcinomas With Fractional Laser and Tirbanibulin Ointment",
+      "title": "Treating Basal and Squamous Cell Carcinomas With Fractional Laser and Tirbanibulin Ointment",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Bruce Robinson, MD",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Keratinocyte Carcinoma",
+        "Basal Cell Carcinomas",
+        "Squamous Cell Carcinoma",
+        "Skin Cancer"
+      ],
+      "interventions": [
+        "Tirbanibulin ointment 1%",
+        "non-ablative fractional laser"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07010692"
+    },
+    {
+      "nctId": "NCT07227870",
+      "briefTitle": "L19IL2/TNF in Patients With Basal Cell Carcinoma",
+      "title": "L19IL2/TNF in Patients With Basal Cell Carcinoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Philogen S.p.A.",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Locally Advanced Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "L19IL2/L19TNF"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07227870"
+    },
+    {
+      "nctId": "NCT07940036",
+      "briefTitle": "Skin Cancer Detection in Primary Care With and Without DermaSensor",
+      "title": "Skin Cancer Detection in Primary Care With and Without DermaSensor",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "DermaSensor, Inc.",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Skin Cancer",
+        "Basal Cell Cancer",
+        "Squamous Cell Carcinoma",
+        "Melanoma (Skin Cancer)",
+        "Melanoma In Situ",
+        "Melanoma Detection"
+      ],
+      "interventions": [
+        "DermaSensor"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07940036"
+    },
+    {
+      "nctId": "NCT07227350",
+      "briefTitle": "L19IL2 or L19TNF or L19IL2/TNF in Patients With Basal Cell Carcinoma (BCC)",
+      "title": "L19IL2 or L19TNF or L19IL2/TNF in Patients With Basal Cell Carcinoma (BCC)",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Philogen S.p.A.",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Locally Advanced Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "L19IL2",
+        "L19TNF",
+        "L19IL2/L19TNF"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07227350"
+    },
+    {
+      "nctId": "NCT05381597",
+      "briefTitle": "5-Fluorouracil and Calcipotriene for Treatment of Low Grade Skin Cancer",
+      "title": "5-Fluorouracil and Calcipotriene for Treatment of Low Grade Skin Cancer",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Boston University",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE2/PHASE3",
+      "conditions": [
+        "Superficial Basal Cell Carcinoma",
+        "Squamous Cell Carcinoma in Situ"
+      ],
+      "interventions": [
+        "Combination cream of 5-fluorouracil and calcipotriene",
+        "5-fluorouracil cream"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT05381597"
+    },
+    {
+      "nctId": "NCT06793423",
+      "briefTitle": "TruScore Standalone Clinical Study",
+      "title": "TruScore Standalone Clinical Study",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "VeriSkin, Inc.",
+      "overallStatus": "ENROLLING_BY_INVITATION",
+      "status": "ENROLLING_BY_INVITATION",
+      "phase": "NA",
+      "conditions": [
+        "Melanoma and Other Malignant Neoplasms of Skin",
+        "Basal Cell Carcinoma of Skin",
+        "Squamous Cell Carcinoma of the Skin"
+      ],
+      "interventions": [
+        "Skin lesion diagnostic device evaluation"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT06793423"
+    },
+    {
+      "nctId": "NCT04534127",
+      "briefTitle": "Alpha Radiation Emitters Device (DaRT) for the Treatment of Cutaneous, Mucosal or Superficial Soft Tissue Neoplasia",
+      "title": "Alpha Radiation Emitters Device (DaRT) for the Treatment of Cutaneous, Mucosal or Superficial Soft Tissue Neoplasia",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Alpha Tau Medical LTD.",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Skin Cancer",
+        "Mucosal Neoplasm of Oral Cavity",
+        "Soft Tissue Neoplasm"
+      ],
+      "interventions": [
+        "Radiation: Diffusing Alpha Radiation Emitters Therapy (DaRT)"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT04534127"
+    },
+    {
+      "nctId": "NCT05592626",
+      "briefTitle": "A Study of a Selective T Cell Receptor (TCR) Targeting, Bifunctional Antibody-fusion Molecule STAR0602 in Participants With Advanced Solid Tumors",
+      "title": "A Study of a Selective T Cell Receptor (TCR) Targeting, Bifunctional Antibody-fusion Molecule STAR0602 in Participants With Advanced Solid Tumors",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Marengo Therapeutics, Inc.",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Advanced Solid Tumors",
+        "Genital Neoplasm, Female",
+        "Urogenital Neoplasms",
+        "Lung Neoplasm",
+        "Neoplasms by Site",
+        "Papillomavirus Infection"
+      ],
+      "interventions": [
+        "STAR0602",
+        "Irinotecan (Camptosar)",
+        "Docetaxel (Taxotere)"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT05592626"
+    },
+    {
+      "nctId": "NCT07786376",
+      "briefTitle": "AI in Histipathological Diagnosis of Bcc",
+      "title": "AI in Histipathological Diagnosis of Bcc",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Al-Azhar University",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Cancer"
+      ],
+      "interventions": [],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07786376"
+    },
+    {
+      "nctId": "NCT00898638",
+      "briefTitle": "Tissue Sample Collection From Patients With Head and Neck Cancer and From Healthy Participants",
+      "title": "Tissue Sample Collection From Patients With Head and Neck Cancer and From Healthy Participants",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Vanderbilt University Medical Center",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Head and Neck Cancer"
+      ],
+      "interventions": [
+        "biologic sample preservation procedure",
+        "medical chart review"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT00898638"
+    },
+    {
+      "nctId": "NCT06907095",
+      "briefTitle": "Cohort Evaluation of Body Fluids Early Detection of Cancer in High-risk Individuals",
+      "title": "Cohort Evaluation of Body Fluids Early Detection of Cancer in High-risk Individuals",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Gustave Roussy, Cancer Campus, Grand Paris",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Risk of Breast Cancer",
+        "Risk of Gynaecological Cancer",
+        "Risk of Colorectal Cancer",
+        "Risk of Upper Gastrointestinal Cancers",
+        "Risk of Hepatic Cancers",
+        "Risk of Lung Cancer"
+      ],
+      "interventions": [
+        "biological samples"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT06907095"
+    },
+    {
+      "nctId": "NCT07215988",
+      "briefTitle": "Studying Off Label Insurance Coverage for Patients With Cutaneous Cancers a \"Filter\" Observational Study",
+      "title": "Studying Off Label Insurance Coverage for Patients With Cutaneous Cancers a \"Filter\" Observational Study",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Ohio State University Comprehensive Cancer Center",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Clinical Stage II Cutaneous Merkel Cell Carcinoma AJCC v8",
+        "Clinical Stage III Cutaneous Merkel Cell Carcinoma AJCC v8",
+        "Clinical Stage IV Cutaneous Merkel Cell Carcinoma AJCC v8",
+        "Locally Advanced Basal Cell Carcinoma",
+        "Locally Advanced Malignant Skin Neoplasm",
+        "Locally Advanced Merkel Cell Carcinoma"
+      ],
+      "interventions": [
+        "Non-Interventional Study"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07215988"
+    },
+    {
+      "nctId": "NCT06309836",
+      "briefTitle": "Retrospective and Prospective Observational Study in Patients With Advanced Basal Cell Carcinoma",
+      "title": "Retrospective and Prospective Observational Study in Patients With Advanced Basal Cell Carcinoma",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Societa Italiana di Dermatologia Medica, Chirurgica, Estetica e di Malattie Sessualmente Trasmesse",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma"
+      ],
+      "interventions": [],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT06309836"
+    },
+    {
+      "nctId": "NCT07361666",
+      "briefTitle": "Impact of Preoperative High-Frequency Ultrasound Cutaneous Lesion Extent Assessment on Excision Margin Positivity in Head and Neck Skin Cancer, and the Relationship Between Preoperative Assessment Methods, Inadequate Excision Margins, and Tumor Recurrence",
+      "title": "Impact of Preoperative High-Frequency Ultrasound Cutaneous Lesion Extent Assessment on Excision Margin Positivity in Head and Neck Skin Cancer, and the Relationship Between Preoperative Assessment Methods, Inadequate Excision Margins, and Tumor Recurrence",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Państwowy Instytut Medyczny Ministerstwa Spraw Wewnętrznych i Administracji",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma of Skin",
+        "Cutaneous Squamous Cell Carcinoma (CSCC)",
+        "Cutaneous Squamous Cell Carcinoma in Situ (CSCCis)",
+        "Cutaneous Squamous Cell Carcinoma of the Head and Neck",
+        "Basal Cell Carcinoma (BCC)",
+        "Basal Cell Carcinoma of the Head and Neck"
+      ],
+      "interventions": [
+        "High-Frequency Ultrasound",
+        "Dermoscopy"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07361666"
+    },
+    {
+      "nctId": "NCT05896839",
+      "briefTitle": "Immunotherapy in Combination With Prednisone and Sirolimus for Kidney Transplant Recipients With Unresectable or Metastatic Skin Cancer",
+      "title": "Immunotherapy in Combination With Prednisone and Sirolimus for Kidney Transplant Recipients With Unresectable or Metastatic Skin Cancer",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Clinical Stage III Cutaneous Melanoma AJCC v8",
+        "Clinical Stage III Cutaneous Merkel Cell Carcinoma AJCC v8",
+        "Clinical Stage IV Cutaneous Melanoma AJCC v8",
+        "Clinical Stage IV Cutaneous Merkel Cell Carcinoma AJCC v8",
+        "Metastatic Basal Cell Carcinoma",
+        "Metastatic Carcinoma in the Skin"
+      ],
+      "interventions": [
+        "Biopsy Procedure",
+        "Biospecimen Collection",
+        "Computed Tomography",
+        "Ipilimumab",
+        "Kidney Biopsy"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT05896839"
+    },
+    {
+      "nctId": "NCT07891949",
+      "briefTitle": "Plasmonic PhotoThermal Therapy (PPTT) With Glucose-Coated Gold Nanoparticles (TSK-001) in Patients With Nodular Basal Cell Carcinoma (nBCC)",
+      "title": "Plasmonic PhotoThermal Therapy (PPTT) With Glucose-Coated Gold Nanoparticles (TSK-001) in Patients With Nodular Basal Cell Carcinoma (nBCC)",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Torskal SAS",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Nodular BCC"
+      ],
+      "interventions": [
+        "TSK-001. Injectable solution of glucose-functionalised plasmonic gold nanoparticles (0.3 mg in 1 mL water for injection) for intratumoural administration.",
+        "808 nm near-infrared (NIR) diode laser (Hyper Diode 808)"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07891949"
+    },
+    {
+      "nctId": "NCT07384078",
+      "briefTitle": "High Intensity Focused Ultrasound vs. Cryotherapy in the Treatment of Basal Cell Carcinomas and Bowen's Disease in Adults",
+      "title": "High Intensity Focused Ultrasound vs. Cryotherapy in the Treatment of Basal Cell Carcinomas and Bowen's Disease in Adults",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Jussi Salonen",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Superficial Basal Cell Carcinoma",
+        "Nodular Basal Cell Carcinoma",
+        "Bowen's Disease",
+        "BCC",
+        "BD"
+      ],
+      "interventions": [
+        "High Intensity Focused Ultrasound",
+        "Cryotherapy"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07384078"
+    },
+    {
+      "nctId": "NCT07455331",
+      "briefTitle": "Flash Radiotherapy for Skin Cancer",
+      "title": "Flash Radiotherapy for Skin Cancer",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Jules Bordet Institute",
+      "overallStatus": "RECRUITING",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Cutaneous Squamous Cell Carcinoma (CSCC)",
+        "Basal Cell Carcinoma (BCC)"
+      ],
+      "interventions": [
+        "FLASH radiotherapy",
+        "Conventional radiotherapy"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07455331"
+    },
+    {
+      "nctId": "NCT05072327",
+      "briefTitle": "Mohs Surgery Combind With Cryotherapy for Eyelid Malignant Tumors.",
+      "title": "Mohs Surgery Combind With Cryotherapy for Eyelid Malignant Tumors.",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Sun Yat-sen University",
+      "overallStatus": "UNKNOWN",
+      "status": "UNKNOWN",
+      "phase": "NA",
+      "conditions": [
+        "Eyelid Tumor"
+      ],
+      "interventions": [
+        "Mohs surgery",
+        "cryotherapy"
+      ],
+      "hasChinaSite": true,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT05072327"
+    },
+    {
+      "nctId": "NCT07670403",
+      "briefTitle": "Digital Phenotyping of Psychological Distress in Skin Cancer Patients",
+      "title": "Digital Phenotyping of Psychological Distress in Skin Cancer Patients",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "West China Hospital",
+      "overallStatus": "WITHDRAWN",
+      "status": "WITHDRAWN",
+      "phase": "NA",
+      "conditions": [
+        "Skin Cancer",
+        "Melanoma (Skin Cancer)",
+        "Squamous Cell Carcinoma Head and Neck Cancer (HNSCC)",
+        "Basal Cell Carcinoma of Skin"
+      ],
+      "interventions": [],
+      "hasChinaSite": true,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT07670403"
+    },
+    {
+      "nctId": "NCT06880848",
+      "briefTitle": "Sonidegib in Adult Patients With Locally Advanced Basal Cell Carcinoma (laBCC) in China",
+      "title": "Sonidegib in Adult Patients With Locally Advanced Basal Cell Carcinoma (laBCC) in China",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Jemincare",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE4",
+      "conditions": [
+        "Carcinoma, Basal Cell (BCC)"
+      ],
+      "interventions": [
+        "Sonidegib Phosphate Capsules"
+      ],
+      "hasChinaSite": true,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT06880848"
+    },
+    {
+      "nctId": "NCT03734913",
+      "briefTitle": "A Phase 1 Study of ZSP1602 in Participants With Advanced Solid Tumors",
+      "title": "A Phase 1 Study of ZSP1602 in Participants With Advanced Solid Tumors",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Guangdong Zhongsheng Pharmaceutical Co., Ltd.",
+      "overallStatus": "UNKNOWN",
+      "status": "UNKNOWN",
+      "phase": "PHASE1",
+      "conditions": [
+        "Basal Cell Carcinoma",
+        "Medulloblastoma",
+        "Adenocarcinoma of Esophagogastric Junction",
+        "Small Cell Lung Cancer",
+        "Neuroendocrine Neoplasm",
+        "Glioblastoma"
+      ],
+      "interventions": [
+        "ZSP1602"
+      ],
+      "hasChinaSite": true,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT03734913"
+    },
+    {
+      "nctId": "NCT03771625",
+      "briefTitle": "Evaluating Structural and Functional Changes of Brain by fMRI and DTI in Patients With Intracranial Germ Cell Tumors",
+      "title": "Evaluating Structural and Functional Changes of Brain by fMRI and DTI in Patients With Intracranial Germ Cell Tumors",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Beijing Neurosurgical Institute",
+      "overallStatus": "UNKNOWN",
+      "status": "UNKNOWN",
+      "phase": "NA",
+      "conditions": [
+        "Intracranial Germ Cell Tumor"
+      ],
+      "interventions": [
+        "radiotherapy"
+      ],
+      "hasChinaSite": true,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT03771625"
+    },
+    {
+      "nctId": "NCT05124951",
+      "briefTitle": "The Efficacy of WVI in Patients With Localized Basal Ganglia Intracranial Germ Cell Tumors",
+      "title": "The Efficacy of WVI in Patients With Localized Basal Ganglia Intracranial Germ Cell Tumors",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Beijing Tiantan Hospital",
+      "overallStatus": "UNKNOWN",
+      "status": "UNKNOWN",
+      "phase": "PHASE2",
+      "conditions": [
+        "Intracranial Germ Cell CNS Tumor, Childhood"
+      ],
+      "interventions": [
+        "Whole-ventricle irradiation",
+        "Carboplatin/etoposide",
+        "Ifosfamide/cisplatin/etoposide",
+        "Second-look surgery"
+      ],
+      "hasChinaSite": true,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT05124951"
+    },
+    {
+      "nctId": "NCT00019331",
+      "briefTitle": "Vaccine Therapy Plus Biological Therapy in Treating Adults With Metastatic Solid Tumors",
+      "title": "Vaccine Therapy Plus Biological Therapy in Treating Adults With Metastatic Solid Tumors",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Colorectal Cancer",
+        "Endometrial Cancer",
+        "Head and Neck Cancer",
+        "Liver Cancer",
+        "Lung Cancer",
+        "Melanoma (Skin)"
+      ],
+      "interventions": [
+        "aldesleukin",
+        "ras peptide cancer vaccine",
+        "sargramostim",
+        "DetoxPC"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT00019331"
+    },
+    {
+      "nctId": "NCT04916002",
+      "briefTitle": "A Trial To Find Out If Vidutolimod Together With Cemiplimab Is Safe And If It Works In Adult Participants With Advanced Cancer Or Metastatic Cancer",
+      "title": "A Trial To Find Out If Vidutolimod Together With Cemiplimab Is Safe And If It Works In Adult Participants With Advanced Cancer Or Metastatic Cancer",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Regeneron Pharmaceuticals",
+      "overallStatus": "TERMINATED",
+      "status": "TERMINATED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Merkel Cell Carcinoma",
+        "Cutaneous Squamous Cell Carcinoma",
+        "Basal Cell Carcinoma",
+        "Triple Negative Breast Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Oropharynx Squamous Cell Carcinoma"
+      ],
+      "interventions": [
+        "vidutolimod",
+        "cemiplimab"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT04916002"
+    },
+    {
+      "nctId": "NCT02587819",
+      "briefTitle": "Investigation of the Safety and Tolerability of BSCT (Anti-nf-P2X7) 10% Ointment",
+      "title": "Investigation of the Safety and Tolerability of BSCT (Anti-nf-P2X7) 10% Ointment",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Biosceptre",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Carcinoma, Basal Cell (BCC)"
+      ],
+      "interventions": [
+        "Treatment with BSCT"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT02587819"
+    },
+    {
+      "nctId": "NCT04349436",
+      "briefTitle": "Study to Investigate the Efficacy and Safety of RP1 in Adult Patients With Organ Transplants and Advanced Skin Malignancies",
+      "title": "Study to Investigate the Efficacy and Safety of RP1 in Adult Patients With Organ Transplants and Advanced Skin Malignancies",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Replimune, Inc.",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Merkel Cell Carcinoma",
+        "Basal Cell Carcinoma",
+        "Locally Advanced Cutaneous Squamous Cell Carcinoma",
+        "Cancer"
+      ],
+      "interventions": [
+        "RP1, intra-tumoral injection, oncolytic virus"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT04349436"
+    },
+    {
+      "nctId": "NCT00555633",
+      "briefTitle": "Use of an SPF30 Sunscreen and an After-sun-lotion in Skin Cancer Risk Patients",
+      "title": "Use of an SPF30 Sunscreen and an After-sun-lotion in Skin Cancer Risk Patients",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Medical University of Graz",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "NA",
+      "conditions": [
+        "Skin Cancer",
+        "Xeroderma Pigmentosum",
+        "Basal Cell Nevus Syndrome"
+      ],
+      "interventions": [],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT00555633"
+    },
+    {
+      "nctId": "NCT00005884",
+      "briefTitle": "Eflornithine to Prevent Skin Cancer in Patients With Previously Treated Early Stage Skin Cancer",
+      "title": "Eflornithine to Prevent Skin Cancer in Patients With Previously Treated Early Stage Skin Cancer",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "University of Wisconsin, Madison",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE3",
+      "conditions": [
+        "Non-melanomatous Skin Cancer"
+      ],
+      "interventions": [
+        "eflornithine"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT00005884"
+    },
+    {
+      "nctId": "NCT03180528",
+      "briefTitle": "Topical Remetinostat in Treating Patient With Cutaneous Basal Cell Cancer",
+      "title": "Topical Remetinostat in Treating Patient With Cutaneous Basal Cell Cancer",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Kavita Sarin",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Skin Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "Remetinostat"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT03180528"
+    },
+    {
+      "nctId": "NCT03769285",
+      "briefTitle": "Skin Cancer Prevention With Nicotinamide in Transplant Recipients - Pilot Trial",
+      "title": "Skin Cancer Prevention With Nicotinamide in Transplant Recipients - Pilot Trial",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Women's College Hospital",
+      "overallStatus": "UNKNOWN",
+      "status": "UNKNOWN",
+      "phase": "PHASE2",
+      "conditions": [
+        "Non-melanoma Skin Cancer",
+        "Carcinoma, Squamous Cell",
+        "Carcinoma, Basal Cell"
+      ],
+      "interventions": [
+        "Nicotinamide",
+        "Placebo oral capsule"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT03769285"
+    },
+    {
+      "nctId": "NCT02017964",
+      "briefTitle": "Combination Chemotherapy in Treating Younger Patients With Newly Diagnosed, Non-metastatic Desmoplastic Medulloblastoma",
+      "title": "Combination Chemotherapy in Treating Younger Patients With Newly Diagnosed, Non-metastatic Desmoplastic Medulloblastoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Children's Oncology Group",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Desmoplastic/Nodular Medulloblastoma",
+        "Medulloblastoma",
+        "Medulloblastoma With Extensive Nodularity",
+        "Nevoid Basal Cell Carcinoma Syndrome"
+      ],
+      "interventions": [
+        "Carboplatin",
+        "Cognitive Assessment",
+        "Cyclophosphamide",
+        "Etoposide",
+        "Laboratory Biomarker Analysis"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT02017964"
+    },
+    {
+      "nctId": "NCT01015898",
+      "briefTitle": "Short Term Effects of Photodynamic Therapy in Basal Cell Carcinoma",
+      "title": "Short Term Effects of Photodynamic Therapy in Basal Cell Carcinoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Shahid Beheshti University of Medical Sciences",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "photodynamic therapy"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT01015898"
+    },
+    {
+      "nctId": "NCT05634421",
+      "briefTitle": "Training Health Care Professional in Detecting BCC on OCT Using E-learning and CUSUM-analysis",
+      "title": "Training Health Care Professional in Detecting BCC on OCT Using E-learning and CUSUM-analysis",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Maastricht University Medical Center",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "E-learning"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT05634421"
+    },
+    {
+      "nctId": "NCT05581342",
+      "briefTitle": "Added Value of OCT for Diagnosing Recurrent BCC After Non-invasive Treatment",
+      "title": "Added Value of OCT for Diagnosing Recurrent BCC After Non-invasive Treatment",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Maastricht University Medical Center",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "NA",
+      "conditions": [
+        "Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "Punch biopsy (3mm)"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT05581342"
+    },
+    {
+      "nctId": "NCT03467789",
+      "briefTitle": "Vitamin D as a Nutritional Neoadjuvant During Photodynamic Therapy of Basal Cell Carcinoma",
+      "title": "Vitamin D as a Nutritional Neoadjuvant During Photodynamic Therapy of Basal Cell Carcinoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Case Comprehensive Cancer Center",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Basal Cell Carcinoma",
+        "Basal Cell Nevus Syndrome"
+      ],
+      "interventions": [
+        "Dietary Vitamin D3 pre-treatment",
+        "Photodynamic therapy",
+        "Serum Maintenance Vitamin D3"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT03467789"
+    },
+    {
+      "nctId": "NCT01212549",
+      "briefTitle": "Comparison of Two Schemes of Cryosurgery and Imiquimod Combination Treatment for Basal Cell Carcinoma",
+      "title": "Comparison of Two Schemes of Cryosurgery and Imiquimod Combination Treatment for Basal Cell Carcinoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "University of Ioannina",
+      "overallStatus": "COMPLETED",
+      "status": "COMPLETED",
+      "phase": "PHASE3",
+      "conditions": [
+        "Basal Cell Carcinoma"
+      ],
+      "interventions": [
+        "Immunocryosurgery",
+        "Cryoimmunotherapy"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT01212549"
+    },
+    {
+      "nctId": "NCT02666833",
+      "briefTitle": "Optical Imaging for Preoperative Delineation of Nonmelanoma Skin Cancers",
+      "title": "Optical Imaging for Preoperative Delineation of Nonmelanoma Skin Cancers",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Massachusetts General Hospital",
+      "overallStatus": "UNKNOWN",
+      "status": "UNKNOWN",
+      "phase": "NA",
+      "conditions": [
+        "Carcinoma, Basal Cell",
+        "Carcinoma, Squamous Cell"
+      ],
+      "interventions": [
+        "Polarization Enhanced Reflectance and Fluorescence System"
+      ],
+      "hasChinaSite": false,
+      "locations": [],
+      "eligibilityCriteria": "",
+      "url": "https://clinicaltrials.gov/study/NCT02666833"
     }
   ]
 };
