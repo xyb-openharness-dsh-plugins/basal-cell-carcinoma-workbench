@@ -1,0 +1,36 @@
+{
+  "topic": "基底细胞癌 (Basal Cell Carcinoma)",
+  "year": "2026",
+  "snapshotDate": "2026-11-23",
+  "retrievedAt": "2026-11-23T05:00:45.066Z",
+  "source": "ClinicalTrials.gov API v2",
+  "tool": "scripts/fetch-bcc-trials-2026.mjs",
+  "queries": [
+    {
+      "param": "query.cond",
+      "keyword": "basal cell carcinoma",
+      "note": "基底细胞癌 (Basal Cell Carcinoma)检索"
+    },
+    {
+      "param": "query.cond",
+      "keyword": "basal cell cancer",
+      "note": "基底细胞癌 (Basal Cell Carcinoma)检索"
+    }
+  ],
+  "recordCount": 523,
+  "dbCount": 523,
+  "sourceStatusRows": 2,
+  "honesty": {
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；试验状态源自登记快照，就诊前须由主治团队核实入排标准",
+    "registryCoverage": "本次快照直接调用 ClinicalTrials.gov API v2；国内中心试验需结合本台登记进一步核验",
+    "mergeRule": "按 NCT 登记号唯一去重合并"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "c212157afaa7d6901910bee08263de6e3300ad4f466f7b19a003d26032979382"
+    },
+    "bcc_trials_2026.sqlite": {
+      "sha256": "72a0f5e84c9fd80b3f898c918fd363dbc628b28f6ce1c77456f068cb2f25ac52"
+    }
+  }
+}
