@@ -69,4 +69,10 @@ test('trial-line: 前端 trial-match.js 待确认项按 0 计且缺档案字段�
 
   const fullRes = M.evaluate(trial, { subtype: '结节型' }, { studyType: 'INTERVENTIONAL' });
   assert.equal(fullRes.tier, '优先核对');
+  assert.equal(typeof fullRes.pct, 'number');
+  assert.equal(fullRes.pct, 100);
+  assert.equal(fullRes.comparedCount >= 2, true);
+
+  const tooFewRes = M.evaluate({ title: 'Basal Cell Carcinoma Study' }, { subtype: '' }, {});
+  assert.equal(tooFewRes.pct, null);
 });

@@ -949,18 +949,29 @@
       html += '<div class="empty"><h3>当前检索条件命中 0 条</h3><p>检索词命中才进展示池，0 命中不等于没有相关研究；可清空关键词或取消中国中心筛选重试。</p></div>';
     } else {
       shown.forEach(function (tr) {
-        var res = global.BCC_TRIAL_MATCH ? global.BCC_TRIAL_MATCH.evaluate(tr, { subtype: pathoSubtype }, { chinaOnly: state.trialChinaOnly }) : { tier: tr.rankTier || '可讨论', band: '部分对得上', items: [], note: '这不是入组资格', honestyNote: '登记状态未核实 · 快照 2026-11-23' };
+        var res = global.BCC_TRIAL_MATCH
+          ? global.BCC_TRIAL_MATCH.evaluate(tr, { subtype: pathoSubtype }, { chinaOnly: state.trialChinaOnly })
+          : { tier: tr.rankTier || '可讨论', band: '部分对得上', pct: null, items: [], matchedCount: 0, comparedCount: 0, unknownCount: 1, note: '这不是入组资格', honestyNote: '登记状态未核实 · 快照 2026-11-23' };
         var tierCls = res.tier === '优先核对' ? 'green' : (res.tier === '暂不匹配' ? 'rose' : 'yellow');
-        html += '<div class="trial-card"><div class="card-head"><div><h3><a href="https://clinicaltrials.gov/study/' + esc(tr.nctId) + '" target="_blank" rel="noopener">' + esc(tr.nctId) + '</a> · ' + esc(tr.briefTitle || tr.title) + '</h3>';
+        var scoreBlock = res.pct != null
+          ? '<div class="score"><b>' + res.pct + '%</b><small>登记字段符合度</small></div>'
+          : '<div class="score score-none"><b>需补充信息</b><small>可对照 &lt;2 不给百分数</small></div>';
+        var sortedItems = (res.items || []).slice().sort(function (a, b) {
+          var w = function (s) { return s === '✕' ? 0 : (s === '?' ? 1 : 2); };
+          return w(a.state) - w(b.state);
+        });
+        html += '<div class="trial-card with-score">' + scoreBlock + '<div class="trial-info">';
+        html += '<div class="card-head"><div><h3><a href="https://clinicaltrials.gov/study/' + esc(tr.nctId) + '" target="_blank" rel="noopener">' + esc(tr.nctId) + '</a> · ' + esc(tr.briefTitle || tr.title) + '</h3>';
         html += '<p>' + esc(tr.sponsor || '公开申办方') + ' · ' + esc(tr.studyType || '') + ' · ' + esc(tr.overallStatus || tr.status || '') + (tr.hasChinaSite ? ' · 含中国中心' : '') + '</p></div>';
-        html += '<span class="pill ' + tierCls + '">' + esc(res.tier) + ' · ' + esc(res.band) + '</span></div>';
+        html += '<span class="pill ' + tierCls + '">' + esc(res.tier) + ' · ' + esc(res.band) + (res.pct != null ? ' · 符合度 ' + res.pct + '%' : '') + '</span></div>';
+        html += '<div class="denom">固定行：<b>' + res.matchedCount + ' / ' + res.comparedCount + ' 项对得上</b> · ' + res.unknownCount + ' 项待确认（待确认按 0 计，不进分母）</div>';
         html += '<div class="trial-ev">';
-        (res.items || []).forEach(function (it) {
+        sortedItems.forEach(function (it) {
           var badge = it.state === '✓' ? '✓ 符合' : (it.state === '✕' ? '✕ 无法自动匹配' : '? 待确认，需核方案原文');
           html += '<div class="trial-ev-row"><span>' + esc(it.state) + '</span><div><b>' + esc(it.label) + '</b>：' + esc(it.got) + ' <span class="muted">(' + esc(badge) + ')</span></div></div>';
         });
         html += '</div><div class="actions" style="justify-content:space-between;margin-top:12px;"><span class="small-note" style="margin-top:0;">' + esc(res.note) + ' · ' + esc(res.honestyNote) + '</span>';
-        html += '<button type="button" class="soft" data-action="save-trial" data-id="' + esc(tr.nctId) + '" data-tier="' + esc(res.band) + '">＋ 收藏到本地清单</button></div></div>';
+        html += '<button type="button" class="soft" data-action="save-trial" data-id="' + esc(tr.nctId) + '" data-tier="' + esc(res.band) + '">＋ 收藏到本地清单</button></div></div></div>';
       });
     }
     return html;

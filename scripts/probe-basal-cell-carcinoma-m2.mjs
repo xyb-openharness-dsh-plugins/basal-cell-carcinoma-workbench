@@ -230,6 +230,22 @@ async function main() {
     });
     check('S1', '支持新建真实患者档案（isDemo=false）并自动切换', createdOk);
 
+    /* 35 号临床试验四件套（评分方块 + 固定分母行） */
+    await page.evaluate(() => {
+      window.BCC_APP.state.profileId = 'demo_a_chen';
+      window.BCC_APP.state.route = 'clinical/search';
+      window.BCC_APP.render();
+    });
+    const trialScoreCheck = await page.evaluate(() => {
+      const card = document.querySelector('.trial-card');
+      const score = card?.querySelector('.score')?.textContent || '';
+      const denom = card?.querySelector('.denom')?.textContent || '';
+      return { count: document.querySelectorAll('.trial-card').length, score, denom };
+    });
+    check('TR1', '临床试验匹配卡渲染评分方块（% + 登记字段符合度）与固定分母行',
+      trialScoreCheck.count >= 1 && /%/.test(trialScoreCheck.score) && trialScoreCheck.score.includes('登记字段符合度') && trialScoreCheck.denom.includes('项对得上'),
+      JSON.stringify(trialScoreCheck));
+
     check('E1', '全流程零控制台报错与未捕获异常', errors.length === 0, errors.slice(0, 3).join('; '));
 
     const failed = results.filter((r) => !r.ok);
