@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PANEL, AGENT_PANE, assertPanelConfig } from '../lib/layout.js';
@@ -43,4 +44,11 @@ test('host-apply: injectTokens 正确替换全部占位符', () => {
     apiBase: '/api/bcc', version: '0.1.0', displayVersion: 'v0.1.0', buildDate: '2026-11-23',
   });
   assert.equal(out, '/api/bcc 0.1.0 v0.1.0 2026-11-23');
+});
+
+test('host-apply: dsh/index.js 必须同时登记 API 路由与 UI 前缀路由', () => {
+  const code = readFileSync(join(ROOT, 'dsh/index.js'), 'utf8');
+  assert.ok(/webServer\.register\(\s*\{\s*kind:\s*['"]prefix['"],\s*path:\s*API_BASE_HOSTED/.test(code), '必须登记 API_BASE_HOSTED');
+  assert.ok(/webServer\.register\(\s*\{\s*kind:\s*['"]prefix['"],\s*path:\s*['"]\/['"]\s*\+\s*API_PREFIX/.test(code) || /webServer\.register\(\s*\{\s*kind:\s*['"]prefix['"],\s*path:\s*API_PREFIX/.test(code), '必须登记 UI 前缀');
+  assert.ok(/export function uiReady\(\)/.test(code), '必须导出 uiReady');
 });

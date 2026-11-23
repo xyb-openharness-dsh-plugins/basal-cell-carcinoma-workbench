@@ -102,12 +102,23 @@ export function apply(ctx, config = {}) {
 
   const workbench = new Workbench({ root });
   workbench.open();
+  ctx.effect(() => workbench.close(), `${API_PREFIX} store close`);
 
+  const handler = createHostHandler(ctx, workbench);
   ctx.effect(() => ctx.webServer.register({
     kind: 'prefix',
     path: API_BASE_HOSTED,
-    handler: createHostHandler(ctx, workbench),
-  }), `${API_PREFIX} hosted`);
+    handler,
+  }), `${API_PREFIX} routes`);
+  ctx.effect(() => ctx.webServer.register({
+    kind: 'prefix',
+    path: '/' + API_PREFIX,
+    handler,
+  }), `${API_PREFIX} ui`);
+}
+
+export function uiReady() {
+  return existsSync(join(PUBLIC_DIR, 'index.html'));
 }
 
 export const Config = Schema.object({

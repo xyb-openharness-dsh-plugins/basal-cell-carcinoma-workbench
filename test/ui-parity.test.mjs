@@ -30,10 +30,9 @@ test('ui-parity: public/index.html 仅使用版本占位符且无硬编码版本
   assert.ok(!/\b20\d\d-\d\d-\d\d\b/.test(html));
 });
 
-test('version-inject: VERSION / package.json / lib/version.js 四处版本同源为 0.1.0', () => {
+test('version-inject: VERSION / package.json / lib/version.js 版本同源', () => {
   const vFile = readFileSync(join(ROOT, 'VERSION'), 'utf8').trim();
   const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
-  assert.equal(vFile, '0.1.0');
   assert.equal(pkg.version, vFile);
   assert.equal(version, vFile);
   assert.equal(displayVersion, 'v' + vFile);

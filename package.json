@@ -1,6 +1,6 @@
 {
   "name": "@xyb-community/basal-cell-carcinoma-workbench",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "基底细胞皮肤癌（BCC · NCCN #45）患者与照护者的本机病程资料工作台：解剖部位高低危分区、Mohs 显微切缘留痕、Hedgehog 通路靶向与免疫治疗毒性监测、防晒行为与第二原发 BCC 长期随访。",
   "private": true,
   "type": "module",

@@ -110,7 +110,7 @@ export function createHandler({ apiBase = '', publicDir, services }) {
     const prefix = apiBase ? (apiBase.endsWith('/') ? apiBase.slice(0, -1) : apiBase) : '';
     const apiPath = prefix && pathname.startsWith(prefix) ? pathname.slice(prefix.length) : pathname;
 
-    if (apiPath === '/api/health' || pathname === '/api/health' || pathname === '/api/bcc/health') {
+    if (apiPath === '/api/health' || apiPath === '/health' || pathname === '/api/health' || pathname === '/api/bcc/health' || pathname === '/api/bcc/api/health') {
       return sendJson(res, 200, {
         ok: true,
         version: services.version,
@@ -141,18 +141,19 @@ export function createHandler({ apiBase = '', publicDir, services }) {
       }
     }
 
-    if (apiPath === '/api/data-root' || pathname === '/api/bcc/data-root') {
+    if (apiPath === '/api/data-root' || apiPath === '/api/root' || apiPath === '/data-root' || apiPath === '/root' || pathname === '/api/bcc/data-root' || pathname === '/api/bcc/root' || pathname === '/api/bcc/api/root') {
       if (method === 'GET') {
         const current = services.dataRoot ? services.dataRoot() : '';
-        return sendJson(res, 200, { ok: true, dataRoot: current });
+        return sendJson(res, 200, { ok: true, dataRoot: current, root: current });
       }
       if (method === 'POST') {
         const body = await readJsonBody(req);
-        const check = checkDataDir(body.dir);
+        const targetDir = body.dir || body.dataRoot || body.root;
+        const check = checkDataDir(targetDir);
         if (!check.ok) return sendJson(res, 400, { ok: false, reason: check.reason });
         try {
           const applied = services.setDataRoot ? services.setDataRoot(check.dir) : check.dir;
-          return sendJson(res, 200, { ok: true, dataRoot: applied });
+          return sendJson(res, 200, { ok: true, dataRoot: applied, root: applied });
         } catch (e) {
           return sendJson(res, 500, { ok: false, error: e.message });
         }
